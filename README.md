@@ -17,4 +17,4 @@ Os testes automatizados validaram a lógica interna das rotas da aplicação em 
 ## Quem fez o quê
 **Aluno A (Catharina Fonseca):** Configurei o repositório e a visibilidade do pacote no GHCR, validei a execução das versões `v1`, `v2` e `v3` via Docker, identifiquei a quebra após a refatoração da porta e executei o rollback com `git revert` gerando a tag `v3`, além de estruturar o `README.md` final.
 
-**Aluno B:** A completar pelo aluno B
+**Aluno B (Joyce Boaventura):** Configurei a publicação de imagens versionadas, alterando o Dockerfile e criando o workflow publicar-imagem.yml. Publiquei as versões v1 e v2, simulei uma falha alterando a porta da API de 5005 para 5006, identifiquei o problema pelos logs e realizei o rollback operacional para a v1.
